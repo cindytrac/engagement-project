@@ -297,6 +297,11 @@ textarea:focus-visible {
   font: inherit;
 }
 
+#sighting-form input:focus::placeholder,
+#sighting-form textarea:focus::placeholder {
+  opacity: 0;
+}
+
 #sighting-form input[type='range'] {
   padding: 8px 0;
   accent-color: #123d69;

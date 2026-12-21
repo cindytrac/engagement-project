@@ -68,9 +68,9 @@ const sightingExpirations = new Map();
 const currentSightings = new Map();
 const maxAvailabilityMs = 7 * 24 * 60 * 60 * 1000;
 const amountLeftLabels = {
-  1: 'Only a little bit left',
-  2: 'A decent amount',
-  3: 'So much food',
+  1: 'Only a Little Bit Left',
+  2: 'A Decent Amount',
+  3: 'So Much Food',
 };
 let selectedLocation = null;
 let selectionMarker = null;
@@ -206,11 +206,11 @@ function renderListings() {
     button.append(title);
 
     const foodAndLocation = document.createElement('span');
-    foodAndLocation.textContent = `${sighting.foodType} - ${sighting.locationName}`;
+    foodAndLocation.textContent = `${sighting.foodType} @ ${sighting.locationName}`;
     button.append(foodAndLocation);
 
     const amountLeft = document.createElement('span');
-    amountLeft.textContent = amountLeftLabels[sighting.amountLeft] || 'Amount not reported';
+    amountLeft.textContent = `Amount Left: ${amountLeftLabels[sighting.amountLeft] || 'Not reported'}`;
     button.append(amountLeft);
 
     const expiration = document.createElement('span');

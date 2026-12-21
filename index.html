@@ -80,15 +80,15 @@
           <form id="sighting-form">
             <label for="sighting-title">Food or Event</label>
             <small class="field-help" id="sighting-title-help">Name the food or event being shared.</small>
-            <input aria-describedby="sighting-title-help" id="sighting-title" maxlength="100" name="title" required>
+            <input aria-describedby="sighting-title-help" id="sighting-title" maxlength="100" name="title" placeholder="e.g. Club Event Leftovers" required>
             
             <label for="location-name">Location Name</label>
             <small class="field-help" id="location-name-help">Name the building, room, or nearby landmark.</small>
-            <input aria-describedby="location-name-help" id="location-name" maxlength="120" name="locationName" required>
+            <input aria-describedby="location-name-help" id="location-name" maxlength="120" name="locationName" placeholder="e.g. Houston Hall, near the Entrance" required>
 
             <label for="food-type">Food Type</label>
-            <small class="field-help" id="food-type-help">Describe the food. Example: cheese pizza, some salad, lots of sodas</small>
-            <input aria-describedby="food-type-help" id="food-type" maxlength="40" name="foodType" required>
+            <small class="field-help" id="food-type-help">Describe the food. </small>
+            <input aria-describedby="food-type-help" id="food-type" maxlength="40" name="foodType" placeholder="e.g. Cheese Pizza, Salad, Drinks" required>
 
             
             <label for="amount-left">How much food is left?</label>
@@ -125,7 +125,7 @@
 
             <label for="sighting-description">Details</label>
             <small class="field-help" id="sighting-description-help"> Optional: Anything else people should know? </small>
-            <textarea aria-describedby="sighting-description-help" id="sighting-description" maxlength="500" name="description" rows="3"></textarea>
+            <textarea aria-describedby="sighting-description-help" id="sighting-description" maxlength="500" name="description" placeholder="e.g. Take what you'd like; table by the entrance." rows="3"></textarea>
 
             <p id="location-status" role="status" aria-live="polite">No location selected.</p>
             <button class="submit-button" id="submit-sighting" type="submit">Submit a Sighting</button>
